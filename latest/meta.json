@@ -1,18 +1,20 @@
 {
  "date": "2026-11-26",
- "post_date": "2026-11-30",
+ "post_date": "2026-12-01",
  "scenario": "G2",
  "title": "ลองเติมเต็มถังได้",
  "g95": 37.44,
  "zone": "ถูกสุดในรอบ 30 วัน",
- "brent_r5": -0.0189,
- "brent_asof": "2026-11-28",
- "brent_close": 90.84,
+ "brent_r5": -0.0151,
+ "brent_asof": "2026-11-30",
+ "brent_close": 88.03,
  "ma30": 39.79,
- "brent_paused": false,
- "roll_days": [],
+ "brent_paused": true,
+ "roll_days": [
+  "2026-11-30"
+ ],
  "ve_blocked": false,
- "r5_prev": 0.0369,
+ "r5_prev": -0.0189,
  "image": "daily_post_20261126.png",
  "caption": "caption_20261126.txt"
 }
