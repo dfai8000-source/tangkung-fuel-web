@@ -1,13 +1,13 @@
 {
  "date": "2026-12-03",
- "post_date": "2026-12-05",
+ "post_date": "2026-12-06",
  "scenario": "G2",
  "title": "ลองเติมเต็มถังได้",
  "g95": 38.19,
  "zone": "โซนถูก",
- "brent_r5": 0.0066,
+ "brent_r5": 0.0087,
  "brent_asof": "2026-12-04",
- "brent_close": 91.44,
+ "brent_close": 91.63,
  "ma30": 38.86,
  "brent_paused": true,
  "roll_days": [
