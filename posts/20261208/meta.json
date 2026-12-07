@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-03",
+ "post_date": "2026-12-08",
+ "scenario": "R1",
+ "title": "เติมแค่พอใช้",
+ "g95": 38.19,
+ "zone": "โซนถูก",
+ "brent_r5": -0.0672,
+ "brent_asof": "2026-12-07",
+ "brent_close": 89.44,
+ "ma30": 38.86,
+ "brent_paused": false,
+ "roll_days": [],
+ "ve_blocked": false,
+ "r5_prev": 0.0087,
+ "image": "daily_post_20261203.png",
+ "caption": "caption_20261203.txt"
+}
