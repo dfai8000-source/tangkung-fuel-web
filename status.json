@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-08 06:13",
+ "updated_at": "2026-12-09 06:14",
  "pump_date": "2026-12-03",
- "brent_asof": "2026-12-07",
- "brent_close": 89.44,
+ "brent_asof": "2026-12-08",
+ "brent_close": 90.67,
  "scenario": "R1",
  "title": "เติมแค่พอใช้",
  "g95": 38.19,
  "ok": true,
- "push_ok": true
+ "push_ok": null
 }
