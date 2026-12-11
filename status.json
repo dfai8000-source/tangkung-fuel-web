@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-11 06:13",
- "pump_date": "2026-12-03",
- "brent_asof": "2026-12-10",
- "brent_close": 89.59,
- "scenario": "G2",
- "title": "ลองเติมเต็มถังได้",
+ "updated_at": "2026-12-12 06:13",
+ "pump_date": "2026-12-12",
+ "brent_asof": "2026-12-11",
+ "brent_close": 82.74,
+ "scenario": "R1",
+ "title": "เติมแค่พอใช้",
  "g95": 38.19,
  "ok": true,
- "push_ok": true
+ "push_ok": null
 }
