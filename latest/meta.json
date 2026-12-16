@@ -1,18 +1,18 @@
 {
  "date": "2026-12-12",
- "post_date": "2026-12-16",
+ "post_date": "2026-12-17",
  "scenario": "R1",
  "title": "เติมแค่พอใช้",
  "g95": 38.19,
  "zone": "กลางกรอบ",
- "brent_r5": -0.1026,
- "brent_asof": "2026-12-15",
- "brent_close": 81.9,
+ "brent_r5": -0.0559,
+ "brent_asof": "2026-12-16",
+ "brent_close": 84.82,
  "ma30": 38.25,
  "brent_paused": false,
  "roll_days": [],
  "ve_blocked": false,
- "r5_prev": -0.0585,
+ "r5_prev": -0.0872,
  "image": "daily_post_20261212.png",
  "caption": "caption_20261212.txt"
 }
